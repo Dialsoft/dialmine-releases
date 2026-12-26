@@ -1,0 +1,14 @@
+{
+  "name": "DIALMINE",
+  "description": "Mine Field for The Major BBS v10",
+  "version": "1.0.1",
+  "tag": "DIALMINE-v1.0.1",
+  "published": "2026-12-26",
+  "setup": "https://github.com/Dialsoft/dialmine-releases/releases/download/DIALMINE-v1.0.1/DIALMINE-v1.0.1-Setup.exe",
+  "setup_size": 375959,
+  "zip": "https://github.com/Dialsoft/dialmine-releases/releases/download/DIALMINE-v1.0.1/DIALMINE-v1.0.1.zip",
+  "zip_size": 108523,
+  "release": "https://github.com/Dialsoft/dialmine-releases/releases/tag/DIALMINE-v1.0.1",
+  "notes": "https://raw.githubusercontent.com/Dialsoft/dialmine-releases/main/RELEASE_NOTES.md",
+  "install": "https://raw.githubusercontent.com/Dialsoft/dialmine-releases/main/INSTALL.TXT"
+}
