@@ -1,0 +1,85 @@
+DIALMINE  Mine Field for The Major BBS v10                Install Guide v1.0.1
+==============================================================================
+
+Clear a field without touching a mine, in ANSI.  Four levels.
+Mine Field 2.00 (1994-1998) by Sirius Software, Inc.
+This version by Marc (Dialsoft) and Claude (Anthropic AI).
+
+WHAT YOU NEED
+- The Major BBS v10 (default folder C:\BBSV10).
+- Nothing else.  No runtimes, no activation code, no trial period.
+- Callers need ANSI turned on (any ANSI-BBS terminal; RIP terminals too).
+
+UPGRADING
+Do the same as below, over the old version.  Players and settings are kept.
+The installer also carries your CNF changes over to the new DIALMINE.MSG, and
+keeps the old file in DIALMINE\BACKUP.  The zip does not: with it, set them
+again.  Scores of the 1990s version can't be used; everybody starts new.
+
+OPTION A: INSTALLER (easiest)
+1. Shut the BBS down completely.
+2. Double-click DIALMINE-v1.0.1-Setup.exe.
+   Windows may say "Windows protected your PC" because the file is new
+   and unsigned: click "More info", then "Run anyway".
+3. Check the folder (C:\BBSV10) and click Install.  The installer will
+   not continue while the BBS is running.
+4. Add the game to a menu (see below) and start the BBS.
+
+OPTION B: ZIP
+1. Shut the BBS down completely.
+2. Unzip DIALMINE-v1.0.1.zip into C:\BBSV10, keeping folders.
+3. Add the game to a menu (see below) and start the BBS.
+
+ADD IT TO A MENU
+The BBS only loads a module while a Menu Tree page uses it.  Add a module
+page for "Mine Field" (for example under your games menu).  If the offline
+editor doesn't list it, add the page with Menu Magician while the BBS is
+running.  The audit trail shows DIALMINE LOADED at startup.
+
+WHAT GETS INSTALLED
+In C:\BBSV10 (the BBS only looks for modules here):
+    DIALMINE.DLL   the game
+    DIALMINE.MDF   module definition
+    DIALMINE.MSG   options and text (the BBS builds DIALMINE.MCV from it)
+In C:\BBSV10\DIALMINE:
+    DIALMINE.TXT   this guide        DIALMINE.RLN  release notes
+    DIALMRG.EXE    carries your edits of DIALMINE.MSG over on an update
+    DIALUNIN.EXE   uninstaller, DIALINST.LOG what Setup did (installer only)
+Created by the game (in C:\BBSV10\DIALMINE):
+    DIALMINE.DAT   players and their scores
+    DIALMINE.CFG   settings          DIALMINE.LOG  only if turned on
+
+FIRST LOOK
+B begins a mission: choose a level, move with the arrow keys, uncover with
+Space, mark a mine with F.  A place can also be typed: 12 5 uncovers it,
+M 12 5 marks it.  H explains it all in three pages.
+
+SYSOP SETTINGS
+On the main menu, holders of the CFGKEY key (default SYSOP) have 1, Settings:
+how many mines a field has, whether the first move may hit one, clearing
+around a number with Space, whether giving up is a loss,
+the key to play, credits per minute, pages, a line at logon, audit trail and
+log file.  Changes are kept in DIALMINE\DIALMINE.CFG and work at once;
+nobody has to leave the game.  The same settings, with an explanation of
+each, are in DIALMINE.MSG (CNF, "DIALMINE Mine Field" pages).  Set "Let the
+settings screen override these?" to NO to use only the CNF values.
+
+IF SOMETHING IS WRONG
+- DIALMINE OLD DIALMINE.MSG in the audit trail: a DIALMINE.MSG from
+  another version is in the BBS folder.  Install the one from this release.
+- The game is not on the list of modules: is DIALMINE.MDF in C:\BBSV10?
+- A caller is told to turn ANSI on: Account settings, ANSI, ON.
+
+UNINSTALL
+Settings > Apps > DIALMINE > Uninstall, with the BBS shut down, or delete
+the files listed above.  Remove the menu page.
+
+SOURCES
+The source of Mine Field 2.00 and of the Sirius library; The Major BBS v10
+module SDK and Developer's Guide; the GSBL Windows Programmer's Guide;
+MBBSEmu (MSG numbering); ECMA-48 (ANSI); code page 437.
+
+CREDITS
+Mine Field 2.00 (1994-1998): Sirius Software, Inc. - the game and the
+library it is built on.  DIALMINE: Marc (Dialsoft) - idea, requirements and
+testing - and Claude (Anthropic AI) - code, builds and tests.
